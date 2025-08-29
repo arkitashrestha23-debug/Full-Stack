@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Web Development Portfolio</title>
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f9f9f9;
+        line-height: 1.6;
+    }
+    header {
+        background-color: #004080;
+        color: white;
+        padding: 20px 0;
+        text-align: center;
+    }
+    nav ul {
+        list-style: none;
+        display: flex;
+        justify-content: center;
+        padding: 0;
+        margin: 10px 0 0 0;
+    }
+    nav ul li {
+        margin: 0 15px;
+    }
+    nav ul li a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+    }
+    section {
+        padding: 20px;
+        margin: 20px auto;
+        max-width: 900px;
+        background-color: white;
+        border-radius: 10px;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+    footer {
+        text-align: center;
+        padding: 10px;
+        background-color: #004080;
+        color: white;
+        margin-top: 20px;
+    }
+    .btn-demo {
+        margin-top: 10px;
+    }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>My Web Development Portfolio</h1>
+  <p>By Your Name</p>
+  <nav>
+    <ul>
+      <li><a href="#fullstack">Full Stack</a></li>
+      <li><a href="#html">HTML</a></li>
+      <li><a href="#css">CSS</a></li>
+      <li><a href="#bootstrap">Bootstrap</a></li>
+      <li><a href="#javascript">JavaScript</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- Full Stack Section -->
+<section id="fullstack">
+  <h2>What is Full Stack Development?</h2>
+  <p>Full stack development involves working with both the front-end (HTML, CSS, JavaScript) and back-end (servers, databases) of web applications. 
+  A full stack developer can build an entire application from designing user interfaces to managing databases and server logic.</p>
+</section>
+
+<!-- HTML Section -->
+<section id="html">
+  <h2>HTML</h2>
+  <p>HTML structures web pages using elements like headings, paragraphs, lists, links, and images.</p>
+  <h3>Example:</h3>
+  <h1>Heading Example</h1>
+  <p>This is a paragraph.</p>
+  <ul>
+    <li>Unordered list item 1</li>
+    <li>Unordered list item 2</li>
+  </ul>
+  <ol>
+    <li>Ordered list item 1</li>
+    <li>Ordered list item 2</li>
+  </ol>
+  <a href="https://www.google.com" target="_blank" class="btn btn-primary btn-demo">Visit Google</a>
+</section>
+
+<!-- CSS Section -->
+<section id="css">
+  <h2>CSS</h2>
+  <p>CSS styles web pages, controlling colors, fonts, layout, and visual effects.</p>
+  <h3>Example:</h3>
+  <p style="color:#004080; font-size:18px; background-color:#e6f2ff; padding:10px; border-radius:5px;">This paragraph is styled with inline CSS!</p>
+</section>
+
+<!-- Bootstrap Section -->
+<section id="bootstrap">
+  <h2>Bootstrap Framework</h2>
+  <p>Bootstrap is a front-end framework with pre-built components and responsive grids. It makes web development faster and ensures mobile-friendly designs.</p>
+  <h3>Example:</h3>
+  <div class="container">
+    <div class="row">
+      <div class="col-md-6">
+        <div class="card p-3 mb-3">
+          <h4>Bootstrap Card 1</h4>
+          <p>This is a card component using Bootstrap.</p>
+          <button class="btn btn-success btn-demo">Click Me</button>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card p-3 mb-3">
+          <h4>Bootstrap Card 2</h4>
+          <p>This is another card component.</p>
+          <button class="btn btn-warning btn-demo">Click Me</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- JavaScript Section -->
+<section id="javascript">
+  <h2>JavaScript</h2>
+  <p>JavaScript adds interactivity to web pages, allowing elements to respond to user actions and create dynamic content.</p>
+  <h3>Example:</h3>
+  <p id="message">Hello World!</p>
+  <button class="btn btn-primary btn-demo" onclick="changeText()">Click to Change Text</button>
+</section>
+
+<footer>
+  <p>© 2025 Your Name</p>
+</footer>
+
+<!-- JavaScript -->
+<script>
+function changeText() {
+    document.getElementById("message").innerHTML = "Text Changed!";
+}
+</script>
+
+</body>
+</html>
